@@ -1,0 +1,6 @@
+@AspCoreWebAPICRUD_HostAddress = http://localhost:5132
+
+GET {{AspCoreWebAPICRUD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
